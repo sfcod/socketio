@@ -16,15 +16,15 @@
     ],
     "require": {
         "php": "^8.0",
-        "symfony/framework-bundle": "^v6.4.10",
+        "symfony/framework-bundle": "^v6.4.10|^7.0",
         "predis/predis": "^1.1 || ^2.0",
         "symfony/monolog-bundle": "^3.10.0",
         "ezyang/htmlpurifier": "^4.0",
-        "symfony/dotenv": "^v6.4.10",
-        "symfony/process": "^v6.4.8"
+        "symfony/dotenv": "^v6.4.10|^7.0",
+        "symfony/process": "^v6.4.8|^7.0"
     },
     "require-dev": {
-        "symfony/phpunit-bridge": "^v6.4.10",
+        "symfony/phpunit-bridge": "^v6.4.10|^7.0",
         "friendsofphp/php-cs-fixer": "^3.62.0"
     },
     "autoload": {
