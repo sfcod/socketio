@@ -30,7 +30,7 @@ class SfCodSocketIoBundle extends Bundle
     /**
      * Add compiler pass.
      */
-    public function build(ContainerBuilder $container)
+    public function build(ContainerBuilder $container): void
     {
         parent::build($container);
 
