@@ -55,7 +55,7 @@ class ProcessCommand extends Command
      *
      * @return int|void|null
      */
-    public function execute(InputInterface $input, OutputInterface $output)
+    public function execute(InputInterface $input, OutputInterface $output): int
     {
         $handler = $input->getOption('handler');
 
